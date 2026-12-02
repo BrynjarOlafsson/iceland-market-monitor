@@ -3,6 +3,17 @@
   "notes": "User-supplied bibliography plus additional identified publications. A missing URL means the citation is listed without an unverified article link. Third-party CAPE coverage uses kind=coverage.",
   "articles": [
     {
+      "title": "Lítið breytt verð­lagning fé­laga í Úr­vals­vísitölunni",
+      "date": "2026-12-01",
+      "year": 2026,
+      "source": "Innherji",
+      "kind": "authored",
+      "topic": "Hlutabréf og eignaverð",
+      "url": "https://www.visir.is/g/20262970678d/litid-breytt-verdlagning-felaga-i-urvalsvisitolunni",
+      "description": "Hlutfall virðis á móti hagsveifluleiðréttum hagnaði fyrir Úrvalsvísitölu Kauphallar Íslands hefur lítið breyst síðastliðna tvo mánuði.",
+      "extra_links": []
+    },
+    {
       "title": "Verðlagning hlutabréfa enn hófleg í sögulegu samhengi",
       "date": "2026-10-01",
       "year": 2026,
